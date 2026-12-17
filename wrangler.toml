@@ -1,0 +1,13 @@
+name = "estetico-dental"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-10-01"
+compatibility_flags = ["nodejs_compat"]
+
+# Non-secret settings. Secrets (keys, service account) are set in the Cloudflare
+# dashboard → Pages → estetico-dental → Settings → Variables and Secrets. See SETUP.md.
+[vars]
+CONSULT_FEE_INR = "600"
+# Rolling window: today + 6 days = 7 days bookable online
+BOOKING_DAYS_AHEAD = "6"
+BOOKING_MIN_LEAD_MINUTES = "120"
+GOOGLE_SHEET_TAB = "Bookings"

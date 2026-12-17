@@ -1,0 +1,14 @@
+# WhatsApp reminder Worker (separate from the website). Deploy with:
+#   npm run deploy:reminders
+# Secrets (set once):  npx wrangler secret put <NAME> --config reminders/wrangler.toml
+#   GOOGLE_SERVICE_ACCOUNT_JSON, GOOGLE_SHEET_ID, WHATSAPP_TOKEN, WHATSAPP_PHONE_NUMBER_ID
+name = "estetico-reminders"
+main = "worker.js"
+compatibility_date = "2026-10-01"
+workers_dev = false
+
+[triggers]
+crons = ["*/15 * * * *"]
+
+[vars]
+GOOGLE_SHEET_TAB = "Bookings"

@@ -1,0 +1,25 @@
+# Dependencies and build output (recreated by npm install / npm run build)
+node_modules/
+dist/
+.wrangler/
+
+# Secrets: never commit these
+.dev.vars
+.env
+.env.*
+*.json.key
+service-account*.json
+*-service-account*.json
+.claude/settings.local.json
+
+# Large design reference, not needed to build the site
+Media/*.mp4
+
+# Separate project (ENT audiogram tool), not part of this website
+audiogram_template.docx
+clinical-report-form.html
+
+# OS / editor clutter
+Thumbs.db
+desktop.ini
+.DS_Store
